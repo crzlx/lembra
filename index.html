@@ -1,0 +1,128 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lembra • Agenda pessoal</title>
+<style>
+@font-face{font-family:Manrope;src:url(manrope.ttf);font-weight:200 800}*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:#163c3b;font:15px Manrope,Arial,sans-serif}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #d6e1de;border-radius:13px;padding:11px 15px;min-width:0}button{font-weight:750;cursor:pointer;transition:transform .18s,background .18s}button:hover{background:#ebf6f0;transform:translateY(-1px)}button:active{transform:scale(.97)}button:focus-visible{outline:3px solid #ff9c58}button svg{vertical-align:middle;margin-right:6px}.primary{background:#086756;color:white;border-color:transparent}.primary:hover{background:#10493f}header{background:white;border-bottom:1px solid #e0e7e5}.wrap,main{max-width:1160px;margin:auto;padding:0 28px}.wrap,.row,nav,.entry,.actions,.brand{display:flex;align-items:center;gap:12px}.wrap{height:80px}.brand{font-size:27px;letter-spacing:-1.4px;font-weight:800;gap:9px}.brand svg{background:#bdf590;border-radius:14px;padding:7px;transform:rotate(-8deg)}.push{margin-left:auto}small,.quiet{color:#56706c;font-size:13px}main{margin:34px auto}.top{justify-content:space-between;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,4vw,43px);letter-spacing:-1.8px;line-height:1.2}h2{letter-spacing:-.7px;font-size:22px}h3{font-size:16px;overflow-wrap:anywhere}nav{background:#e3ebe8;gap:2px;padding:5px;border-radius:16px}nav button{border:0;background:transparent;color:#476763}nav .on{background:white;color:#075744;box-shadow:0 2px 6px #09312615}.grid{display:grid;grid-template-columns:minmax(0,1fr) 319px;gap:24px;margin-top:26px}.hero{background:#124b44;color:white;border-radius:25px;position:relative;overflow:hidden;padding:30px 32px;min-height:190px;display:grid;align-content:center;gap:9px}.hero h2{font-size:clamp(24px,2.5vw,32px);letter-spacing:-1px}.hero p,.hero h2{max-width:70%;overflow-wrap:anywhere}.hero p{color:#d3eee4}.hero small{color:#cbffa5;text-transform:uppercase;font-weight:800;letter-spacing:1.6px;font-size:11px}.hero svg{position:absolute;right:1%;width:31%;top:50%;transform:translateY(-50%)}
+.panel,.entry{background:white;border-radius:20px;border:1px solid #e0e8e5}.panel{padding:22px;margin-bottom:16px}.panel p{line-height:1.6;margin:10px 0 16px}.bar{height:9px;background:#e2ebe7;border-radius:10px;margin:17px 0 10px;overflow:hidden}.bar div{height:100%;background:#23a584;transition:width .25s}.panel button{width:100%}.panel h3{font-size:18px;letter-spacing:-.4px}.panel button+button{margin-top:8px}.section{margin:24px 0 14px;justify-content:space-between}.entry{padding:16px 19px;margin-bottom:10px;gap:16px}.entry .copy{flex:1;min-width:0}.entry p{font-size:13px;margin-top:5px;color:#59736e;overflow-wrap:anywhere}.entry .when{font-size:18px;font-weight:800;letter-spacing:-.5px;min-width:64px;text-align:center}.when small{display:block;font-size:11px;letter-spacing:0}.entry .check{width:25px;height:25px;border-radius:50%;padding:0;border:2px solid #b2c9c2;flex-shrink:0}.done .check{background:#1a806a;color:white;border-color:#1a806a}.done h3{text-decoration:line-through;color:#617b75}.tag{background:#e5f6ef;color:#18654e;border-radius:10px;font-size:12px;font-weight:750;padding:6px 10px}.hot{background:#ffeadf;color:#a84119}.edit{border:0;padding:9px;color:#50716a}.edit svg{margin:0}.day{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin:20px 0 10px}.hint{font-size:12px;line-height:1.7;color:#5d7571}.switch{display:flex;justify-content:space-between;align-items:center;margin:16px 0}.switch input{width:20px;height:20px;accent-color:#096957}.actions{flex-wrap:wrap;margin-top:20px}dialog{padding:25px;border:0;border-radius:24px;color:inherit;max-width:min(460px,94vw);width:100%;box-shadow:0 20px 80px #10383333}dialog::backdrop{background:#102f2db0}form label{display:grid;gap:6px;font-size:13px;font-weight:700;margin-top:14px}form .row label{flex:1;min-width:0}input,select{width:100%;font-weight:500;background:#f8faf9}#remove{color:#ad4123}.empty{padding:34px 22px;text-align:center}.empty button{margin-top:15px;width:auto}#alarm p{margin:14px 0;white-space:pre-line;overflow-wrap:anywhere}#saveState{margin-top:12px}
+@media(max-width:880px){.grid{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;gap:10px}.panel{margin:0}.wrap,main{padding:0 16px}.wrap{height:68px}main{margin:20px auto}.wrap small{display:none}.wrap .primary{margin-left:auto}}
+@media(max-width:590px){.brand{font-size:22px}.brand svg{width:35px;height:35px}.wrap button{font-size:13px;padding:10px}.top nav{width:100%}nav button{flex:1;padding:10px 4px}.hero{padding:20px;min-height:158px}.hero p{font-size:13px}.grid{margin-top:15px;gap:12px}.entry{padding:14px 10px;gap:8px}.entry .when{font-size:15px;min-width:47px}.entry h3{font-size:14px}.entry p{font-size:12px}.entry .tag{display:none}.entry:has(.hot){border-left:4px solid coral}.edit{padding:4px}.section h2{font-size:19px}.section button{font-size:12px;padding:8px}aside{display:block}.panel{margin-bottom:12px}.actions button{font-size:13px;padding:9px}dialog{padding:18px}select,input{padding:10px 6px}.entry .check{width:22px;height:22px}}
+</style>
+<header><div class="wrap"><div class="brand"><svg viewBox="0 0 32 32" width="41" height="41" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 23Q7 20 7 13A9 9 0 0 1 25 13Q25 20 28 23Z M13 27 Q16 31 19 27 M14 4V2"/></svg>Lembra</div><small class="push" id="date"></small><button class="primary" id="add">＋ Novo lembrete</button></div></header>
+<main><div class="row top"><h1>Minha agenda</h1><nav><button id="daily">Dia a dia</button><button id="events">Eventos</button></nav></div>
+<div class="grid"><section><div class="hero">
+<small id="headline"></small><h2 id="next"></h2><p id="sub"></p>
+<svg aria-hidden="true" viewBox="0 0 240 200"><circle cx="128" cy="100" r="93" fill="#236359"/><g transform="rotate(12 130 104)"><path d="M91 153L78 174M166 153L180 174" stroke="#fdb575" stroke-width="13" stroke-linecap="round"/><path fill="#ff9256" d="M46 54Q50 4 102 18L46 57M204 54Q200 4 148 18L204 57"/><circle cx="126" cy="98" r="73" fill="#bff79a"/><circle cx="126" cy="98" r="61" fill="#fff9e7"/><path d="M126 49v6M126 141v6M77 98h6M169 98h6" stroke="#326c5a" stroke-width="5" stroke-linecap="round"/><path d="M98 80L126 98L147 65" fill="none" stroke="#103e37" stroke-width="8" stroke-linecap="round"/><circle cx="126" cy="98" r="7" fill="#ff895a"/></g><path fill="#fff5b8" d="M22 65q3 17 17 19Q24 86 22 103Q20 86 5 84Q20 82 22 65M208 130l5 12 12 4-12 4-5 12-4-12-12-4 12-4Z"/></svg>
+</div><div class="row section"><h2 id="heading"></h2><button id="filter">Ocultar concluídos</button></div><div id="list"></div></section>
+<aside><div class="panel"><h3 id="progress"></h3><div class="bar"><div id="fill"></div></div><small id="count"></small></div>
+<div class="panel"><h3>Avisos sonoros</h3><p class="quiet">Escolha a antecedência e o intervalo dos avisos em cada lembrete.</p><button id="sound" class="primary">Ativar som</button><button id="test">▷　Testar alarme</button><p class="hint">Mantenha esta aba aberta. O navegador pode atrasar alertas em segundo plano ou com a tela bloqueada.</p></div>
+<div class="panel" id="samples"><h3>Modo de demonstração</h3><p class="quiet">Os exemplos não disparam alarmes. Crie um lembrete para receber avisos.</p><button id="clear">Retirar exemplos</button></div>
+<p class="hint" id="saveState">Salvo apenas neste navegador.</p></aside></div></main>
+<dialog id="editor"><form id="form"><h2 id="formTitle"></h2>
+<label>Nome<input id="name" placeholder="Ex. Buscar encomenda" maxlength="90" required></label>
+<label>Categoria<select id="kind"><option value="task">Dia a dia</option><option value="event">Evento</option></select></label>
+<div class="row"><label>Data<input type="date" id="day" required></label><label>Horário<input type="time" id="time" required></label></div>
+<div class="row"><label>Primeiro aviso<select id="lead"><option value="0">Na hora</option><option value="5">5 min antes</option><option value="10">10 min antes</option><option value="15">15 min antes</option><option value="30">30 min antes</option><option value="60">1 hora antes</option><option value="1440">1 dia antes</option></select></label>
+<label>Repetir até a hora<select id="repeat"><option value="0">Não repetir</option><option value="5">A cada 5 min</option><option value="10">A cada 10 min</option><option value="15">A cada 15 min</option><option value="30">A cada 30 min</option></select></label></div>
+<p class="hint" id="schedule"></p>
+<label>Observações<input id="memo" placeholder="Local ou detalhes" maxlength="180"></label>
+<label class="switch">Repetir a tarefa todos os dias<input id="routine" type="checkbox"></label><label class="switch">Marcar como urgente<input id="urgent" type="checkbox"></label>
+<div class="actions"><button type="button" id="remove">Excluir</button><button class="push" type="button" id="cancel">Cancelar</button><button class="primary">Salvar</button></div></form></dialog>
+<dialog id="alarm"><h2 id="alarmTitle"></h2><p id="message"></p><button class="primary" id="ok">Entendi</button></dialog>
+<script>
+const $=x=>document.getElementById(x), pad=x=>String(x).padStart(2,'0'), date=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),clock=d=>pad(d.getHours())+':'+pad(d.getMinutes()),key='lembra.v1'
+function offset(days){let d=new Date();d.setDate(d.getDate()+days);return date(d)}
+function fmt(day){return new Date(day+'T12:00').toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}
+let today=offset(0),tab='task',hide=false,edit,ctx,enabled=false
+let items=[['Caminhada no parque','07:30',0,10],['Reunião de equipe','10:00',0,30],['Buscar encomenda','14:00',0,30],['Aula de inglês','19:00',0,15],['Festa de aniversário','18:30',2,60],['Encontro com amigos','20:00',4,30]].map(([name,time,d,lead],i)=>({id:String(i),sample:true,name,time,day:offset(d),kind:d?'event':'task',lead,repeat:i===2?5:0,done:i===0,urgent:i===2,memo:i===4?'Levar o presente':''}))
+try{items=JSON.parse(localStorage.getItem(key))||items}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(items))}catch{$('saveState').textContent='Sem espaço para salvar as alterações.'}}
+function html(tag,parent,text,cls){let e=document.createElement(tag);if(cls)e.className=cls;e.textContent=text;parent.append(e);return e}
+function occurrence(x){return x.routine&&x.day<today?today:x.day}
+function moment(x,d=occurrence(x)){return +new Date(d+'T'+x.time)}
+function done(x){return x.routine?x.completed===occurrence(x):x.done}
+function info(x){return [x.lead?(x.lead===1440?'1 dia antes':x.lead+' min antes'):'Na hora',x.repeat?'a cada '+x.repeat+' min':'',x.routine?'diariamente':'',x.memo].filter(Boolean).join(' · ')}
+function render(){
+ $('date').textContent=fmt(today)
+ const tasks=tab==='task',all=items.filter(x=>x.kind===tab).sort((a,b)=>moment(a)-moment(b)),left=all.filter(x=>!done(x)),up=left.find(x=>moment(x)>=Date.now())
+ $('daily').classList.toggle('on',tasks);$('events').classList.toggle('on',!tasks)
+ $('headline').textContent=up?(tasks?'Próxima tarefa':'Próximo evento'):'Sua agenda'
+ $('next').textContent=up?up.name:'Sem compromissos futuros'
+ $('sub').textContent=up?((occurrence(up)===today?'Hoje':fmt(occurrence(up)))+' às '+up.time):'Use o botão Novo lembrete para agendar.'
+ $('progress').textContent=tasks?'Progresso das tarefas':'Progresso dos eventos'
+ $('count').textContent=(all.length-left.length)+' de '+all.length+' concluídos'
+ $('fill').style.width=(all.length?100*(all.length-left.length)/all.length:0)+'%'
+ $('heading').textContent=tasks?'Minhas tarefas':'Meus eventos'
+ $('filter').textContent=hide?'Mostrar concluídos':'Ocultar concluídos'
+ $('samples').hidden=!items.some(x=>x.sample)
+ const list=$('list');list.replaceChildren();let day=''
+ for(let x of hide?left:all){
+ const d=occurrence(x)
+ if(day!==d){html('div',list,d===today?'Hoje':d===offset(1)?'Amanhã':fmt(d),'day');day=d}
+ const row=html('div',list,'','entry'+(done(x)?' done':'')),check=html('button',row,done(x)?'✓':'','check')
+ check.ariaLabel=(done(x)?'Reabrir ':'Concluir ')+x.name
+ check.onclick=()=>{if(x.routine)x.completed=done(x)?'':d;else x.done=!x.done;save();render()}
+ html('div',row,x.time,'when');let copy=html('div',row,'','copy');html('h3',copy,x.name);html('p',copy,info(x))
+ if(x.urgent&&!done(x))html('span',row,'Urgente','tag hot')
+ let button=html('button',row,'✎','edit');button.ariaLabel='Editar '+x.name;button.onclick=()=>openEditor(x)
+ }
+ if(!list.children.length){let box=html('div',list,'Nenhum item nesta lista.','panel empty');html('button',box,'＋ Adicionar','primary').onclick=()=>openEditor()}
+}
+function schedule(){
+ let lead=+$('lead').value
+ for(let o of $('repeat').options)o.disabled=+o.value>lead
+ if(+$('repeat').value>lead)$('repeat').value='0'
+ let t=+new Date($('day').value+'T'+$('time').value)
+ $('schedule').textContent=Number.isFinite(t)?'Primeiro aviso em '+new Date(t-lead*60000).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'.':''
+ $('routine').parentElement.style.display=$('kind').value==='task'?'flex':'none'
+}
+function openEditor(x){
+ edit=x;let soon=new Date(Date.now()+3600000)
+ let a=x||{name:'',kind:tab,day:date(soon),time:clock(soon),lead:30,repeat:0,memo:''}
+ for(let k of ['name','kind','day','time','lead','repeat','memo'])$(k).value=a[k]
+ if(x)$('day').value=occurrence(x)
+ for(let k of ['routine','urgent'])$(k).checked=!!a[k]
+ $('formTitle').textContent=x?'Editar lembrete':'Novo lembrete';$('remove').hidden=!x;schedule();$('editor').showModal()
+}
+$('form').oninput=schedule
+$('form').onsubmit=e=>{
+ e.preventDefault();const x={id:edit?.id||crypto.randomUUID(),done:edit?.done||false}
+ for(let k of ['name','kind','day','time','memo'])x[k]=$(k).value.trim()
+ if(!x.name)return $('name').focus()
+ x.lead=+$('lead').value;x.repeat=+$('repeat').value;x.urgent=$('urgent').checked;x.routine=x.kind==='task'&&$('routine').checked
+ if(!edit&&moment(x)<Date.now()-59000)return alert('Escolha um horário futuro.')
+ if(edit)items[items.indexOf(edit)]=x;else items.push(x)
+ tab=x.kind;hide=false;save();$('editor').close();render();tick()
+}
+$('remove').onclick=()=>{if(confirm('Excluir este lembrete?')){items=items.filter(x=>x!==edit);save();$('editor').close();render()}}
+$('cancel').onclick=()=>$('editor').close()
+$('add').onclick=()=>openEditor()
+$('daily').onclick=()=>{tab='task';render()}
+$('events').onclick=()=>{tab='event';render()}
+$('filter').onclick=()=>{hide=!hide;render()}
+$('clear').onclick=()=>{items=items.filter(x=>!x.sample);save();render()}
+function ring(){
+ if(!ctx||ctx.state!=='running')return
+ for(const delay of [0,.34]){let o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+delay;o.frequency.value=790;g.gain.setValueAtTime(.001,t);g.gain.exponentialRampToValueAtTime(.12,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+.31);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.32)}
+}
+async function enable(){try{ctx??=new AudioContext();await ctx.resume();enabled=true;$('sound').textContent='Som ligado · Desativar';return true}catch{$('sound').textContent='Som indisponível';return false}}
+$('sound').onclick=async()=>{if(enabled){enabled=false;$('sound').textContent='Ativar som'}else if(await enable())ring()}
+function notify(title,text){let open=$('alarm').open;$('alarmTitle').textContent=title;$('message').textContent=(open?$('message').textContent+'\n':'')+text;if(!open)$('alarm').showModal();if(enabled)ring()}
+$('test').onclick=async()=>{await enable();notify('Teste de alarme','Reunião em 5 minutos. Este aviso é uma simulação.')}
+$('ok').onclick=()=>$('alarm').close()
+let minute=0
+function tick(){
+ let now=Date.now(),alerts=[]
+ if(Math.floor(now/60000)!==minute){minute=Math.floor(now/60000);today=offset(0);render()}
+ for(let x of items){
+ if(x.sample)continue
+ for(let d of x.routine?[today,offset(1)]:[x.day]){
+ if(d<x.day||(x.routine?x.completed===d:x.done))continue
+ const end=moment(x,d),first=end-x.lead*60000
+ if(now<first||now>=end+60000)continue
+ const interval=x.repeat*60000
+ let due=interval?(now>=end?end:first+Math.floor((now-first)/interval)*interval):first
+ if(x.last>=due)continue
+ x.last=due;alerts.push(x.name+' • '+(d!==today?'amanhã às ':'às ')+x.time)
+ }}
+ if(alerts.length){save();notify('Hora de lembrar',alerts.join('\n'))}
+}
+save();tick();setInterval(tick,3000);document.addEventListener('visibilitychange',tick)
+</script></html>
