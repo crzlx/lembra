@@ -4,6 +4,43 @@
 .panel,.entry{background:white;border-radius:20px;border:1px solid #e0e8e5}.panel{padding:22px;margin-bottom:16px}.panel p{line-height:1.6;margin:10px 0 16px}.bar{height:9px;background:#e2ebe7;border-radius:10px;margin:17px 0 10px;overflow:hidden}.bar div{height:100%;background:#23a584;transition:width .25s}.panel button{width:100%}.panel h3{font-size:18px;letter-spacing:-.4px}.panel button+button{margin-top:8px}.section{margin:24px 0 14px;justify-content:space-between}.entry{padding:16px 19px;margin-bottom:10px;gap:16px}.entry .copy{flex:1;min-width:0}.entry p{font-size:13px;margin-top:5px;color:#59736e;overflow-wrap:anywhere}.entry .when{font-size:18px;font-weight:800;letter-spacing:-.5px;min-width:64px;text-align:center}.when small{display:block;font-size:11px;letter-spacing:0}.entry .check{width:25px;height:25px;border-radius:50%;padding:0;border:2px solid #b2c9c2;flex-shrink:0}.done .check{background:#1a806a;color:white;border-color:#1a806a}.done h3{text-decoration:line-through;color:#617b75}.tag{background:#e5f6ef;color:#18654e;border-radius:10px;font-size:12px;font-weight:750;padding:6px 10px}.hot{background:#ffeadf;color:#a84119}.edit{border:0;padding:9px;color:#50716a}.edit svg{margin:0}.day{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin:20px 0 10px}.hint{font-size:12px;line-height:1.7;color:#5d7571}.switch{display:flex;justify-content:space-between;align-items:center;margin:16px 0}.switch input{width:20px;height:20px;accent-color:#096957}.actions{flex-wrap:wrap;margin-top:20px}dialog{padding:25px;border:0;border-radius:24px;color:inherit;max-width:min(460px,94vw);width:100%;box-shadow:0 20px 80px #10383333}dialog::backdrop{background:#102f2db0}form label{display:grid;gap:6px;font-size:13px;font-weight:700;margin-top:14px}form .row label{flex:1;min-width:0}input,select{width:100%;font-weight:500;background:#f8faf9}#remove{color:#ad4123}.empty{padding:34px 22px;text-align:center}.empty button{margin-top:15px;width:auto}#alarm p{margin:14px 0;white-space:pre-line;overflow-wrap:anywhere}#saveState{margin-top:12px}
 @media(max-width:880px){.grid{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;gap:10px}.panel{margin:0}.wrap,main{padding:0 16px}.wrap{height:68px}main{margin:20px auto}.wrap small{display:none}.wrap .primary{margin-left:auto}}
 @media(max-width:590px){.brand{font-size:22px}.brand svg{width:35px;height:35px}.wrap button{font-size:13px;padding:10px}.top nav{width:100%}nav button{flex:1;padding:10px 4px}.hero{padding:20px;min-height:158px}.hero p{font-size:13px}.grid{margin-top:15px;gap:12px}.entry{padding:14px 10px;gap:8px}.entry .when{font-size:15px;min-width:47px}.entry h3{font-size:14px}.entry p{font-size:12px}.entry .tag{display:none}.entry:has(.hot){border-left:4px solid coral}.edit{padding:4px}.section h2{font-size:19px}.section button{font-size:12px;padding:8px}aside{display:block}.panel{margin-bottom:12px}.actions button{font-size:13px;padding:9px}dialog{padding:18px}select,input{padding:10px 6px}.entry .check{width:22px;height:22px}}
+@media screen{
+:root[data-look]{--base:#fff;--card:#fff;--text:#19243b;--secondary:#53607a;--edge:#dce1ec;--tint:color-mix(in srgb,var(--highlight) 10%,var(--card));--deep:color-mix(in srgb,var(--brandColor) 42%,#111321);--shade:color-mix(in srgb,var(--brandColor) 15%,var(--base));--wash:linear-gradient(135deg,var(--shade),var(--base) 72%)}
+:root[data-look=dark]{color-scheme:dark;--base:#090a0e;--card:#191b23;--text:#f5f5fc;--secondary:#bac3d6;--edge:#373b4b;--shade:color-mix(in srgb,var(--brandColor) 30%,#090a0e)}
+:root[data-fade=no]{--wash:var(--base)}
+html[data-look] body{min-height:100vh;background:var(--wash) fixed;color:var(--text)}
+#paletteButton{display:inline-grid;place-items:center;width:39px;height:39px;padding:0!important;border:1px solid var(--edge);border-radius:50%;background:var(--card);color:var(--highlight);flex:none;margin:0}
+#paletteButton:hover{box-shadow:0 0 0 4px var(--tint)}
+#paletteButton svg{display:block;background:none;margin:0;padding:0}
+#look{font:500 15px/1.5 Manrope,'Segoe UI',sans-serif;color:var(--text);background:var(--card);border:1px solid var(--edge);border-radius:23px;box-sizing:border-box;width:min(385px,94vw);max-width:94vw;padding:23px;margin:auto;box-shadow:0 24px 80px #08091642}
+#look::backdrop{background:#080a1688;backdrop-filter:blur(4px)}
+#look .lookHead,#look .modes,#look .tones,#look label{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#look strong{font-size:21px;letter-spacing:-.6px}
+#look p,#look label{font-size:14px;color:var(--secondary);margin:18px 0 9px;font-weight:650}
+#look label{justify-content:start;margin:22px 0;gap:10px;cursor:pointer}
+#look input{appearance:auto;height:19px;width:19px;padding:0;accent-color:var(--brandColor);margin:0}
+#look button{background:var(--card);color:var(--text);padding:10px;border-radius:12px;cursor:pointer;font:700 14px Manrope,Arial,sans-serif;border:1px solid var(--edge);margin:0;min-width:0}
+#look .lookHead:first-child button{border:0;font-size:21px;padding:0 6px}
+#look .modes button{flex:1}
+#look .modes [aria-pressed=true]{background:var(--tint);border-color:var(--highlight);color:var(--highlight)}
+#look button.finish{color:white;background:var(--brandColor);padding-inline:20px}
+#look .tones button{border:0;background:var(--sw);color:white;width:min(39px,10vw);aspect-ratio:1;padding:0;border-radius:50%;font-size:19px}
+#look .tones [aria-pressed=true]{outline:2px solid var(--highlight);outline-offset:3px}
+#look button:hover{filter:brightness(1.12)}
+}
+@media print{#look,#paletteButton{display:none!important}}
+
+@media screen{
+header,.entry,.panel,dialog,button,select,input{background:var(--card);color:var(--text);border-color:var(--edge)}
+.quiet,.hint,small,.entry p,.done h3,.when small{color:var(--secondary)}
+.hero{background:linear-gradient(110deg,var(--deep),var(--brandColor))}
+.hero p,.hero small{color:white}.brand svg{background:var(--tint);color:var(--highlight)}
+nav,.bar,button:hover{background:var(--tint)}nav button{color:var(--secondary)}nav .on{background:var(--card);color:var(--highlight)}
+.primary,.primary:hover,.done .check,.bar div{background:var(--brandColor);border-color:var(--brandColor);color:white}
+.edit{color:var(--highlight)}.check{background:var(--card)}#remove{color:var(--highlight)}
+@media(max-width:880px){#paletteButton{margin-left:auto}.wrap .primary{margin-left:0}.wrap{gap:6px}}
+@media(max-width:355px){.wrap{padding:0 7px}.brand{font-size:19px;gap:4px}.wrap .primary{font-size:12px;padding:7px}}
+}
 </style>
 <header><div class="wrap"><div class="brand"><svg viewBox="0 0 32 32" width="41" height="41" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 23Q7 20 7 13A9 9 0 0 1 25 13Q25 20 28 23Z M13 27 Q16 31 19 27 M14 4V2"/></svg>Lembra</div><small class="push" id="date"></small><button class="primary" id="add">＋ Novo lembrete</button></div></header>
 <main><div class="row top"><h1>Minha agenda</h1><nav><button id="daily">Dia a dia</button><button id="events">Eventos</button></nav></div>
@@ -125,4 +162,43 @@ function tick(){
  if(alerts.length){save();notify('Hora de lembrar',alerts.join('\n'))}
 }
 save();tick();setInterval(tick,3000);document.addEventListener('visibilitychange',tick)
+</script>
+<script>;(()=>{
+const root=document.documentElement, app='lembra',home=app==='portfolio',k='appearance.'+app
+const colors=[['Violeta','#7136c1','#ccafff'],['Azul','#215aca','#9bc1ff'],['Esmeralda','#086955','#83ead3'],['Rosa','#ae2867','#ffa3cf'],['Terracota','#a24012','#ffb890'],['Índigo','#4d47c7','#b1b3ff']]
+const defaults={tone:2,mode:home?'dark':'light',fade:true}
+let pref={...defaults}
+try{Object.assign(pref,JSON.parse(localStorage.getItem(k)))}catch{}
+if(home)pref.mode=root.dataset.theme==='light'?'light':'dark'
+const trigger=document.createElement('button')
+trigger.type='button';trigger.id='paletteButton';trigger.title='Personalizar aparência';trigger.ariaLabel=trigger.title
+trigger.innerHTML='<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M12 3a9 9 0 1 0 0 18c4 0 1-4 3-5s6 1 6-5c0-4-4-8-9-8Z"/><g fill="currentColor" stroke="none"><circle cx="7" cy="12" r="1.55"/><circle cx="10" cy="8" r="1.55"/><circle cx="15" cy="8" r="1.55"/></g></svg>'
+document.querySelector('#add').before(trigger)
+const box=document.createElement('dialog');box.id='look';box.setAttribute('aria-labelledby','lookTitle')
+box.innerHTML='<div class="lookHead"><strong id="lookTitle">Aparência</strong><button aria-label="Fechar" data-close>×</button></div><p>Tema</p><div class="modes"><button data-mode="light">☀　Claro</button><button data-mode="dark">☾　Escuro</button></div><p>Cor de destaque</p><div class="tones"></div><label><input type="checkbox"> Degradê de fundo</label><div class="lookHead"><button data-reset>Restaurar padrão</button><button data-close class="finish">Pronto</button></div>'
+document.body.append(box)
+const fade=box.querySelector('input')
+colors.forEach(([name,c],i)=>{let b=document.createElement('button');b.title=name;b.ariaLabel=name;b.style.setProperty('--sw',c);b.dataset.index=i;b.onclick=()=>{pref.tone=i;apply()};box.querySelector('.tones').append(b)})
+function apply(){
+ const [,base,soft]=colors[pref.tone]||colors[0]
+ const dark=pref.mode==='dark'
+ root.dataset.look=pref.mode;root.dataset.fade=pref.fade?'yes':'no'
+ root.style.setProperty('--brandColor',base);root.style.setProperty('--highlight',dark?soft:base)
+ box.querySelectorAll('[data-index]').forEach(b=>{let on=+b.dataset.index===pref.tone;b.setAttribute('aria-pressed',on);b.textContent=on?'✓':''})
+ box.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===pref.mode))
+ fade.checked=pref.fade
+ try{localStorage.setItem(k,JSON.stringify(pref))}catch{}
+}
+function change(mode){
+ if(home&&mode!==pref.mode){document.getElementById('theme').click();return}
+ pref.mode=mode;apply()
+}
+if(home)document.getElementById('theme').addEventListener('click',()=>{pref.mode=root.dataset.theme;apply()})
+box.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>change(b.dataset.mode))
+fade.onchange=()=>{pref.fade=fade.checked;apply()}
+box.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>box.close())
+box.querySelector('[data-reset]').onclick=()=>{pref.tone=defaults.tone;pref.fade=true;change(defaults.mode)}
+trigger.onclick=()=>box.showModal()
+apply()
+})()
 </script></html>
